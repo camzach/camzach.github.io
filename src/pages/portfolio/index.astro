@@ -67,7 +67,7 @@ const content = await getCollection("portfolio");
               <a
                 style={`--angle: ${Math.random() * 360}deg`}
                 class="content-item"
-                href={`/portfolio/${item.slug}`}
+                href={`/portfolio/${item.id}`}
               >
                 {item.data.banner && <img src={item.data.banner} />}
 
